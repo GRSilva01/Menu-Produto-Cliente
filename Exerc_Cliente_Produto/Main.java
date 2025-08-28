@@ -26,6 +26,7 @@ public class Main {
         int opcao, opcCliente;
         String selectProd;
         List<Produto> produtos = new ArrayList<>();
+
         List<Cliente> clientes = new ArrayList<>();
 
 
@@ -43,6 +44,14 @@ public class Main {
                 switch (opcao) {
 
                     case 1:{
+                        System.out.println("Cpf do cliente: ");
+                        String clienteBusca = ler.nextLine();
+                        int cliente = buscarClientePorNomeCpf(clientes, "", clienteBusca);
+                        List<Produto> produtosComprados = new ArrayList<>();
+                        System.out.println("Produto comprado: ");
+                        String prodComprado = ler.nextLine();
+                        int prodIndex = buscarProdutoPorNome(produtos, prodComprado);
+
                         break;
                     }
 
